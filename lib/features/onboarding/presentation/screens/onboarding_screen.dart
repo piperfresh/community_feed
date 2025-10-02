@@ -35,6 +35,15 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
             image: AssetImage('Onboarding_Image'.png),
             fit: BoxFit.cover,
           ),
+          gradient: LinearGradient(
+            colors: [
+              context.colorScheme.tertiary.withOpacity(0.0),
+              context.colorScheme.tertiary,
+            ],
+            begin: Alignment.topCenter,
+            end: Alignment.bottomCenter,
+            stops: const [0.0, 1.0],
+          ),
         ),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
@@ -68,9 +77,6 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                   8.sbH,
                   OnboardingButton(
                     backgroundColor: context.colorScheme.surfaceContainerHighest,
-                    // backgroundColor: context.colorScheme.surfaceVariant,
-                    // backgroundColor: context.colorScheme.surface,
-                    // backgroundColor: Colors.transparent,
                     iconAsset: 'email'.svg,
                     buttonText: 'Continue with E-mail',
                     isBorderSideAvailable: true,
