@@ -67,7 +67,10 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                   ),
                   8.sbH,
                   OnboardingButton(
-                    backgroundColor: context.colorScheme.surface,
+                    backgroundColor: context.colorScheme.surfaceContainerHighest,
+                    // backgroundColor: context.colorScheme.surfaceVariant,
+                    // backgroundColor: context.colorScheme.surface,
+                    // backgroundColor: Colors.transparent,
                     iconAsset: 'email'.svg,
                     buttonText: 'Continue with E-mail',
                     isBorderSideAvailable: true,
