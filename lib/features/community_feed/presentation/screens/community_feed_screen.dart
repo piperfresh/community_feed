@@ -54,8 +54,6 @@ class _CommunityFeedScreenState extends State<CommunityFeedScreen>
                             begin: Alignment.topCenter,
                             end: Alignment.bottomCenter,
                             colors: [
-                              // context.colorScheme.onSecondaryContainer,
-                              // context.colorScheme.surfaceContainerHighest,
                               context.colorScheme.tertiary.withOpacity(0.1),
                               context.colorScheme.tertiary.withOpacity(0.5),
                             ],
