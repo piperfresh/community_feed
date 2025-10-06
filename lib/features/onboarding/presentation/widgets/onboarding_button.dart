@@ -20,7 +20,6 @@ class OnboardingButton extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    // debugPrint("Button color: ${context.colorScheme.surface.value}");
     return SizedBox(
       height: 48.h,
       width: 342.w,
